@@ -1,0 +1,15 @@
+# C/C++ compiled files
+*.o
+*.out
+*.exe
+*.wasm
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables file
+.env
+
+# IDE and OS files
+.vscode/
+.DS_Store
